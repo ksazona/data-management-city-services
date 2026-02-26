@@ -1,0 +1,36 @@
+asset_id,asset_type,install_date,status,zone,lat,lon
+A1001,Streetlight,2012-05-14,active,Z1,59.3326,18.0649
+A1002,Streetlight,2011/09/03,active,Z1,59.3341,18.0612
+A1003,Traffic Signal,2016-02-20,active,Z2,59.3299,18.0686
+A1004,Bike Rack,2019-07-01,active,Z3,59.3370,18.0710
+A1005,Bench,2018-03-11,active,Z2,59.3310,18.0700
+A1006,Streetlight,invalid_date,ACTIVE,Z2,59.3302,18.0671
+A1007,Traffic Signal,2010-12-30,retired,Z1,59.3350,18.0600
+A1008,Bench,2017-06-22,active,Z9,59.3333,18.0666
+A1009,Bike Rack,2020-08-19,active,Z3,not_a_lat,18.0722
+A1010,Streetlight,2013-11-05,active,Z2,59.3288,18.0699
+A1011,Bench,2015-01-14,active,Z2,59.3315,18.0655
+A1012,Streetlight,2014-04-30,active,Z3,59.3362,18.0730
+A1013,Traffic Signal,2016/02/20,active,Z2,59.3299,18.0686
+A1014,Bike Rack,2019-07-01,ACTIVE,Z3,59.3370,18.0710
+A1015,Bench,2018-03-11,active,Z2,59.3310,18.0700
+A1016,Streetlight,2012-10-10,active,Z4,59.3401,18.0751
+A1017,Streetlight,2012-10-10,active,Z4,59.3403,18.0753
+A1018,Streetlight,2012-10-10,active,Z4,59.3405,18.0755
+A1019,Bench,2019-04-18,active,Z5,59.3420,18.0780
+A1020,Bench,2019-04-18,active,Z5,59.3422,18.0782
+A1021,Bike Rack,2021-06-06,active,Z5,59.3430,18.0790
+A1022,Traffic Signal,2009-01-09,retired,Z2,59.3270,18.0620
+A1023,Streetlight,2016-09-19,active,Z2,59.3260,18.0610
+A1024,Streetlight,2016-09-19,active,Z2,59.3265,18.0615
+A1025,Bench,2011-07-07,active,Z1,59.3348,18.0608
+A1026,Bench,2011-07-07,active,Z1,59.3349,18.0609
+A1027,Bike Rack,2018-12-12,active,Z3,59.3380,18.0720
+A1028,Bike Rack,2018-12-12,active,Z3,59.3382,18.0722
+A1029,Streetlight,2010-05-05,active,Z9,59.3330,18.0660
+A1030,Streetlight,2010-05-05,active,Z9,59.3331,18.0661
+A1031,Traffic Signal,2017-08-08,active,Z4,59.3410,18.0760
+A1032,Traffic Signal,invalid_date,active,Z4,59.3412,18.0762
+A1033,Bench,2022-02-02,active,Z4,59.3415,18.0765
+A1034,Streetlight,2023-03-03,active,Z5,59.3435,18.0795
+A1035,Bike Rack,2023-03-03,active,Z5,59.3437,18.0797

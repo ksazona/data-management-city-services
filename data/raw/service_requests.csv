@@ -1,0 +1,51 @@
+request_id,created_ts,closed_ts,category,priority,status,zone,asset_id,description
+SR0001,2026-01-02 08:15,2026-01-02 12:30,Streetlight Out,high,closed,Z1,A1001,Lamp flickering
+SR0002,2026-01-02 09:05,,Pothole,medium,open,Z2,,Pothole near intersection
+SR0003,2026/01/02 10:40,2026-01-05 15:00,Traffic Signal Issue,high,closed,Z2,A1003,Signal stuck on red
+SR0004,2026-01-03 07:10,2026-01-03 08:00,Graffiti,low,closed,Z3,,Graffiti on wall
+SR0005,invalid_date,,Streetlight Out,high,open,Z1,A9999,Outage on main road
+SR0006,2026-01-03 18:45,2026-01-04 10:20,Bench Repair,low,closed,Z2,A1005,Loose plank
+SR0007,2026-01-04 11:30,,Bike Rack Damage,medium,open,Z3,A1004,Bent rack
+SR0008,2026-01-04 12:00,2026-01-04 12:30,Streetlight Out,high,closed,Z1,A1002,Completely dark
+SR0009,2026-01-05 06:10,2026-01-06 09:00,Traffic Signal Issue,high,closed,Z1,A1007,Timing off
+SR0010,2026-01-05 09:55,,Streetlight Out,medium,open,Z2,A1006,Intermittent
+SR0011,2026-01-05 14:20,2026-01-07 16:00,Pothole,medium,closed,Z2,,Multiple potholes
+SR0012,2026-01-06 08:05,,Bench Repair,low,open,Z2,A1011,Paint peeling
+SR0013,2026-01-06 09:30,2026-01-06 10:00,Graffiti,low,closed,Z3,,Tag on sign
+SR0014,2026-01-06 12:40,,Streetlight Out,high,open,Z9,A1008,Light out
+SR0015,2026-01-07 07:25,2026-01-07 09:15,Bike Rack Damage,medium,closed,Z3,A1009,Rack missing bolts
+SR0016,2026-01-07 10:10,,Traffic Signal Issue,high,open,Z2,A1013,Pedestrian button broken
+SR0017,2026-01-07 11:00,2026-01-07 13:30,Streetlight Out,high,closed,Z3,A1012,Pole leaning
+SR0018,2026-01-08 08:45,,Bench Repair,low,open,Z2,A1015,Wobbly bench
+SR0019,2026-01-08 09:20,2026-01-08 12:00,Streetlight Out,medium,closed,Z2,A1010,Dim light
+SR0020,2026-01-08 15:10,,Graffiti,low,open,Z1,,Graffiti on underpass
+SR0021,2026-01-09 06:55,2026-01-10 09:00,Streetlight Out,high,closed,Z1,A1001,Second outage
+SR0022,2026-01-09 10:25,,Streetlight Out,high,open,Z1,A1014,Asset status mixed case
+SR0023,2026-01-10 12:15,2026-01-10 13:00,Bike Rack Damage,medium,closed,Z3,A1004,Scratched
+SR0024,2026-01-10 16:30,,Traffic Signal Issue,high,open,Z2,A1003,Intermittent failure
+SR0025,2026-01-11 08:00,,Streetlight Out,high,open,Z4,A1016,Out near park
+SR0026,2026-01-11 08:05,,Streetlight Out,high,open,Z4,A1017,Out near school
+SR0027,2026-01-11 08:10,2026-01-11 11:00,Streetlight Out,high,closed,Z4,A1018,Fixed quickly
+SR0028,2026-01-11 09:30,,Bench Repair,low,open,Z5,A1019,Loose armrest
+SR0029,2026-01-11 09:35,2026-01-12 10:00,Bench Repair,low,closed,Z5,A1020,Repaint needed
+SR0030,2026-01-11 10:00,,Bike Rack Damage,medium,open,Z5,A1021,Leaning rack
+SR0031,2026-01-11 10:10,,Traffic Signal Issue,high,open,Z2,A1022,Old signal malfunction
+SR0032,2026-01-11 11:20,2026-01-11 11:40,Graffiti,low,closed,Z4,,Small tag
+SR0033,2026-01-12 07:00,,Streetlight Out,medium,open,Z2,A1023,Flickers at night
+SR0034,2026-01-12 07:05,,Streetlight Out,medium,open,Z2,A1024,Flickers at night
+SR0035,2026-01-12 07:10,2026-01-12 08:10,Streetlight Out,medium,closed,Z1,A1025,Dark sidewalk
+SR0036,2026-01-12 07:20,2026-01-12 08:20,Streetlight Out,medium,closed,Z1,A1026,Dark sidewalk
+SR0037,2026-01-12 08:00,,Bike Rack Damage,medium,open,Z3,A1027,Bent frame
+SR0038,2026-01-12 08:10,,Bike Rack Damage,medium,open,Z3,A1028,Bent frame
+SR0039,2026-01-12 09:00,,Streetlight Out,high,open,Z9,A1029,Outage
+SR0040,2026-01-12 09:05,2026-01-12 09:55,Streetlight Out,high,closed,Z9,A1030,Outage resolved
+SR0041,2026-01-12 10:00,,Traffic Signal Issue,high,open,Z4,A1031,Timing issue
+SR0042,2026-01-12 10:05,,Traffic Signal Issue,high,open,Z4,A1032,Install date invalid in assets
+SR0043,2026-01-12 11:00,,Bench Repair,low,open,Z4,A1033,Cracked wood
+SR0044,2026-01-12 11:05,,Streetlight Out,high,open,Z5,A1034,New pole out
+SR0045,2026-01-12 11:10,,Bike Rack Damage,medium,open,Z5,A1035,New rack bent
+SR0046,2026-01-12 12:00,2026-01-12 12:30,Streetlight Out,high,closed,Z2,,Asset missing but category requires it
+SR0047,2026-01-12 12:10,,Pothole,medium,open,Z5,,Large pothole
+SR0048,2026-01-12 12:30,2026-01-12 13:10,Graffiti,low,closed,Z2,,Marker on wall
+SR0049,2026-01-12 13:00,,Streetlight Out,high,open,Z1,A9998,Unknown asset id
+SR0050,2026-01-12 13:30,,Bench Repair,low,open,Z2,,Missing asset id but required
